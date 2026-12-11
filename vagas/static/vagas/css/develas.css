@@ -5,6 +5,7 @@
   --cor-destaque: #9d2599;
 }
 
+
 .bg-develas, .badge-develas { background-color: var(--cor-principal); }
 .text-develas { color: var(--cor-principal); }
 .borda-destaque { border-top: 4px solid var(--cor-destaque) !important; }
@@ -17,7 +18,7 @@
 .btn-borda:hover, .btn-borda.active {
   background-color: var(--cor-principal);
   border-color: var(--cor-principal);
-  color: #fff;
+  color: #f8ddf4;
 }
 .btn-develas:hover { filter: brightness(0.85); }
 .btn-borda {
