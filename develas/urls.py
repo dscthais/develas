@@ -12,6 +12,7 @@ urlpatterns = [
     path("sobre/", views.sobre, name="sobre"),
     path("vagas/", views.mural, name="mural"),
     path("vagas/<int:vaga_id>/", views.detalhe, name="detalhe"),
+    path("vagas/<int:vaga_id>/candidatar/", views.candidatar, name="candidatar"),
     path("mentoras/", views.mentoras, name="mentoras"),
     path("contato/", views.contato, name="contato"),
     path("entrar/", auth_views.LoginView.as_view(), name="entrar"),
